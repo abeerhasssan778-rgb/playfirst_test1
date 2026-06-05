@@ -8,7 +8,7 @@ test('login test', async ({ page }) => {
     .fill('standard_user');
 
   await page.locator('[data-test="password"]')
-    .fill('secret_sauce11');
+    .fill('secret_sauce');
 
   await page.locator('[data-test="login-button"]')
     .click();
